@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta Monocromática Minimalista */
+  --color-brand-black: #0a0a0a;     /* Negro profundo para textos principales */
+  --color-brand-dark: #171717;      /* Gris muy oscuro para fondos invertidos */
+  --color-brand-gray: #525252;      /* Gris medio para textos secundarios */
+  --color-brand-light: #f5f5f5;     /* Gris súper claro para diferenciar secciones */
+  --color-brand-white: #ffffff;
+  
+  /* Tipografías: Serif editorial + Sans ultra limpia */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-brand-white text-brand-black font-body antialiased; }
+  h1, h2, h3, h4 { @apply font-heading tracking-tight; }
+}
+
+@layer components {
+  /* Botones minimalistas: bordes finos o negro sólido */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-brand-black text-brand-white text-xs font-semibold uppercase tracking-widest hover:bg-brand-gray transition-colors duration-300;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-8 py-4 border border-brand-black text-brand-black text-xs font-semibold uppercase tracking-widest hover:bg-brand-black hover:text-brand-white transition-colors duration-300;
+  }
+  .container-custom {
+    @apply max-w-7xl mx-auto px-6 lg:px-12;
+  }
+}
+
+/* =========================================
+     ANIMACIONES DE SCROLL (REVEAL)
+     ========================================= */
+  .reveal-element {
+    opacity: 0;
+    transform: translateY(40px); /* Arranca un poco más abajo */
+    transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1); /* Curva de animación súper suave */
+  }
+
+  .reveal-element.is-visible {
+    opacity: 1;
+    transform: translateY(0); /* Sube a su posición original */
+  }
+
+  /* Para hacer un efecto cascada (que aparezcan uno tras otro) */
+  .delay-100 { transition-delay: 100ms; }
+  .delay-200 { transition-delay: 200ms; }
+  .delay-300 { transition-delay: 300ms; }

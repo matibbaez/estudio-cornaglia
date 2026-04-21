@@ -1,0 +1,496 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const practicas = [
+  { num: '01', title: 'Derecho Laboral', desc: 'Defensa del trabajador frente a despidos, diferencias salariales y empleo no registrado.' },
+  { num: '02', title: 'Accidentes de Trabajo', desc: 'Reclamos ante ART y comisiones médicas. Búsqueda de la reparación integral.' },
+  { num: '03', title: 'Derecho Sindical', desc: 'Asesoramiento a organizaciones gremiales y defensa de la representación colectiva.' },
+  { num: '04', title: 'Seguridad Social', desc: 'Jubilaciones, pensiones y reajustes. Protegemos los derechos adquiridos.' }
+];
+---
+
+<Layout 
+  title="Estudio Cornaglia | Derecho Social y Laboral" 
+  description="Especialistas en temas del derecho social y la defensa de los trabajadores en Gran Buenos Aires y CABA. Más de 60 años de trayectoria."
+>
+  <main class="grow">
+    
+    <section id="inicio" class="relative bg-brand-white min-h-[85vh] flex items-center border-b border-gray-200">
+      <div class="container-custom py-20 lg:py-24 text-center flex flex-col items-center">
+        
+        <div class="inline-flex items-center gap-4 mb-8 reveal-element">
+          <span class="w-12 h-px bg-brand-black block"></span>
+          <span class="text-brand-gray text-[10px] font-bold uppercase tracking-[0.25em]">Establecidos en 1963</span>
+          <span class="w-12 h-px bg-brand-black block"></span>
+        </div>
+
+        <h1 class="text-5xl md:text-6xl lg:text-7xl xl:text-[5rem] font-heading font-bold text-brand-black leading-[1.1] tracking-tight max-w-4xl mb-10 reveal-element delay-100">
+          Defensa técnica <br/>
+          <span class="italic font-normal text-brand-gray">del derecho social.</span>
+        </h1>
+        
+        <div class="w-12 h-px bg-gray-300 mb-10 reveal-element delay-200"></div>
+
+        <p class="text-base md:text-lg text-brand-gray font-light max-w-2xl leading-relaxed mb-12 reveal-element delay-300">
+          Más de seis décadas de ejercicio profesional ininterrumpido en Gran Buenos Aires y CABA, protegiendo incansablemente los derechos de trabajadores y sindicatos.
+        </p>
+        
+        <div class="flex items-center justify-center gap-3 mb-12 reveal-element delay-300">
+          <div class="flex text-brand-black gap-1">
+            {Array(5).fill('').map(()=>(
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            ))}
+          </div>
+          <span class="text-brand-black text-[10px] font-semibold uppercase tracking-widest">4.7 <span class="text-brand-gray font-normal">/ 27 Reseñas Google</span></span>
+        </div>
+
+        <div class="w-full max-w-xs reveal-element delay-300">
+          <a href="#contacto" class="btn-primary w-full">
+            Iniciar Consulta
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="estudio" class="py-24 lg:py-32 bg-brand-white border-b border-gray-200">
+      <div class="container-custom grid lg:grid-cols-12 gap-16 lg:gap-24 items-center">
+        
+        <div class="lg:col-span-5 order-2 lg:order-1 reveal-element">
+          <div class="w-full aspect-3/4 bg-gray-100 overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=800&q=80" 
+              alt="Dr. Ricardo J. Cornaglia" 
+              class="w-full h-full object-cover grayscale"
+            />
+          </div>
+          <div class="mt-4 flex justify-between items-center">
+            <span class="text-brand-black font-heading font-semibold text-lg">Dr. Ricardo J. Cornaglia</span>
+            <span class="text-brand-gray text-[9px] uppercase tracking-[0.2em]">Socio Fundador</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-8 lg:space-y-10 order-1 lg:order-2 lg:pl-10">
+          
+          <div class="reveal-element delay-100">
+            <span class="text-brand-gray text-[10px] font-bold uppercase tracking-[0.25em] block mb-4 lg:mb-6">Nuestra Filosofía</span>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-brand-black leading-[1.1] tracking-tight">
+              Ética, doctrina y <br/>
+              <span class="italic text-brand-gray font-normal">compromiso social.</span>
+            </h2>
+          </div>
+          
+          <div class="w-12 h-px bg-brand-black reveal-element delay-200"></div>
+          
+          <div class="space-y-6 text-base md:text-lg text-brand-gray font-light leading-relaxed max-w-2xl reveal-element delay-300">
+            <p>
+              Nuestro estudio fue concebido con una misión inquebrantable: equilibrar la balanza en las relaciones laborales, aportando rigor técnico y una dedicación absoluta a la defensa de los trabajadores.
+            </p>
+            <p>
+              A lo largo de más de seis décadas, no solo hemos ejercido la abogacía de manera contenciosa en los tribunales, sino que hemos participado activamente en la creación de doctrina para la evolución del derecho social en la República Argentina.
+            </p>
+            <p class="font-heading italic text-xl text-brand-black pt-4">
+              "El derecho social no es una rama más; es la herramienta fundamental para garantizar la dignidad humana."
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="equipo" class="py-24 lg:py-32 bg-brand-light border-b border-gray-200">
+      <div class="container-custom">
+        
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8 reveal-element">
+          <div>
+            <span class="text-brand-gray text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Capital Humano</span>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-brand-black tracking-tight leading-[1.1]">
+              Profesionales <br/>
+              <span class="italic text-brand-gray font-normal">asociados.</span>
+            </h2>
+          </div>
+          <p class="max-w-sm text-brand-gray font-light text-sm md:text-base leading-relaxed text-left md:text-right">
+            Un equipo de abogados estrictamente seleccionados, formados bajo la doctrina del estudio y con vasta experiencia en litigios complejos.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 border-t border-brand-black pt-12">
+          
+          <div class="group reveal-element">
+            <div class="w-full aspect-4/5 bg-gray-200 mb-6 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Dr. Martín Álvarez" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-[1.5s] ease-out"/>
+            </div>
+            <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black mb-2">Dr. Martín Álvarez</h3>
+            <span class="text-brand-gray text-[10px] uppercase tracking-[0.2em] block mb-4">Abogado Senior</span>
+            <p class="text-brand-gray font-light text-sm md:text-base leading-relaxed">Especialista en accidentes de trabajo y litigios contra ART. Más de 15 años de experiencia en el fuero laboral.</p>
+          </div>
+
+          <div class="group reveal-element delay-100">
+            <div class="w-full aspect-4/5 bg-gray-200 mb-6 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Dra. Laura Montes" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-[1.5s] ease-out"/>
+            </div>
+            <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black mb-2">Dra. Laura Montes</h3>
+            <span class="text-brand-gray text-[10px] uppercase tracking-[0.2em] block mb-4">Abogada Asociada</span>
+            <p class="text-brand-gray font-light text-sm md:text-base leading-relaxed">Experta en derecho sindical, negociaciones colectivas y encuadramiento convencional.</p>
+          </div>
+
+          <div class="group reveal-element delay-200">
+            <div class="w-full aspect-4/5 bg-gray-200 mb-6 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80" alt="Dr. Federico Silva" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-[1.5s] ease-out"/>
+            </div>
+            <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black mb-2">Dr. Federico Silva</h3>
+            <span class="text-brand-gray text-[10px] uppercase tracking-[0.2em] block mb-4">Abogado Asociado</span>
+            <p class="text-brand-gray font-light text-sm md:text-base leading-relaxed">Dedicado a la seguridad social, reajustes jubilatorios y amparos por salud ante obras sociales.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="practica" class="py-24 lg:py-32 bg-brand-white border-b border-gray-200">
+      <div class="container-custom">
+        
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 lg:mb-20 gap-8 reveal-element">
+          <div class="max-w-2xl">
+            <span class="text-brand-gray text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Especialidades</span>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-brand-black tracking-tight leading-[1.1]">
+              Áreas de <br/>
+              <span class="italic text-brand-gray font-normal">práctica.</span>
+            </h2>
+          </div>
+          <p class="max-w-sm text-brand-gray font-light text-sm md:text-base leading-relaxed text-left md:text-right">
+            Intervención especializada y estratégica en conflictos vinculados a las relaciones del trabajo y la seguridad social.
+          </p>
+        </div>
+
+        <div class="border-t border-brand-black">
+          {practicas.map((p, index) => (
+            <div 
+              class="accordion-item border-b border-gray-200 group cursor-pointer reveal-element" 
+              style={`transition-delay: ${index * 100}ms;`}
+              data-open={index === 0 ? "true" : "false"}
+            >
+              
+              <div class="accordion-header py-8 lg:py-10 flex items-center justify-between bg-brand-white hover:bg-brand-light transition-colors duration-300 px-2 lg:px-4">
+                <div class="flex items-center gap-6 lg:gap-12">
+                  <span class="text-brand-gray/40 text-2xl lg:text-4xl font-heading italic w-8 lg:w-12">{p.num}</span>
+                  <h3 class="text-2xl md:text-3xl lg:text-4xl font-heading font-semibold text-brand-black transition-colors">
+                    {p.title}
+                  </h3>
+                </div>
+                
+                <div class="relative w-5 h-5 flex items-center justify-center shrink-0 text-brand-black">
+                  <span class="absolute w-full h-[1.5px] bg-current transition-transform duration-500"></span>
+                  <span class="accordion-icon-vertical absolute w-full h-[1.5px] bg-current transition-all duration-500 rotate-90"></span>
+                </div>
+              </div>
+              
+              <div class="accordion-content grid transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]" style={`grid-template-rows: ${index === 0 ? '1fr' : '0fr'};`}>
+                <div class="overflow-hidden">
+                  <div class="pb-8 lg:pb-12 pl-16 lg:pl-28 max-w-3xl pr-4">
+                    <p class="text-brand-gray font-light text-sm md:text-base leading-relaxed">
+                      {p.desc}
+                    </p>
+                    
+                    <div class="pt-6 mt-6 border-t border-gray-100">
+                      <a href="#contacto" class="text-[10px] uppercase tracking-widest text-brand-black font-bold hover:text-brand-gray transition-colors flex items-center gap-2">
+                        Consultar este caso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+
+    <section id="precedentes" class="py-24 lg:py-32 bg-brand-white border-b border-gray-200">
+      <div class="container-custom">
+        
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8 reveal-element">
+          <div>
+            <span class="text-brand-gray text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Jurisprudencia Relevante</span>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-brand-black tracking-tight leading-[1.1]">
+              Sentando <br/>
+              <span class="italic text-brand-gray font-normal">precedente.</span>
+            </h2>
+          </div>
+          <p class="max-w-sm text-brand-gray font-light text-sm md:text-base leading-relaxed text-left md:text-right">
+            Nuestra labor en los tribunales ha impulsado fallos que hoy son pilares fundamentales en la defensa de los derechos laborales en Argentina.
+          </p>
+        </div>
+
+        <div class="border-t border-brand-black">
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 py-10 border-b border-gray-200 group reveal-element">
+            <div class="lg:col-span-2 flex items-start">
+              <span class="text-3xl font-heading text-brand-gray italic">2018</span>
+            </div>
+            <div class="lg:col-span-4">
+              <span class="text-[10px] uppercase tracking-widest text-brand-gray block mb-2">Corte Suprema de Justicia</span>
+              <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black">Caso "Rodríguez c/ Aseguradora"</h3>
+            </div>
+            <div class="lg:col-span-6">
+              <p class="text-brand-gray font-light text-sm md:text-base leading-relaxed">Logramos la declaración de inconstitucionalidad de los topes indemnizatorios en accidentes de trabajo, garantizando la reparación integral del daño para el trabajador afectado.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 py-10 border-b border-gray-200 group reveal-element delay-100">
+            <div class="lg:col-span-2 flex items-start">
+              <span class="text-3xl font-heading text-brand-gray italic">2012</span>
+            </div>
+            <div class="lg:col-span-4">
+              <span class="text-[10px] uppercase tracking-widest text-brand-gray block mb-2">Cámara Nacional de Apelaciones</span>
+              <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black">Fallo "Sindicato de Comercio"</h3>
+            </div>
+            <div class="lg:col-span-6">
+              <p class="text-brand-gray font-light text-sm md:text-base leading-relaxed">Defensa exitosa de la libertad sindical y reincorporación de delegados gremiales despedidos sin causa, sentando base para la protección de la representación obrera.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 py-10 border-b border-gray-200 group reveal-element delay-200">
+            <div class="lg:col-span-2 flex items-start">
+              <span class="text-3xl font-heading text-brand-gray italic">2005</span>
+            </div>
+            <div class="lg:col-span-4">
+              <span class="text-[10px] uppercase tracking-widest text-brand-gray block mb-2">Tribunal de Trabajo Pcia. Bs. As.</span>
+              <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black">Doctrina de Responsabilidad Solidaria</h3>
+            </div>
+            <div class="lg:col-span-6">
+              <p class="text-brand-gray font-light text-sm md:text-base leading-relaxed">Extensión de la responsabilidad a las empresas principales por fraudes laborales cometidos mediante tercerizaciones y subcontrataciones encubiertas.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="bitacora" class="py-24 lg:py-32 bg-brand-light border-b border-gray-200">
+      <div class="container-custom">
+
+        <div class="grid lg:grid-cols-12 gap-16 lg:gap-20">
+          
+          <div class="lg:col-span-5 flex flex-col justify-between reveal-element">
+            <div class="lg:sticky lg:top-32">
+              <span class="text-brand-gray text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Archivo y Doctrina</span>
+              <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-brand-black tracking-tight leading-[1.1] mb-6">
+                La <br/>
+                <span class="italic text-brand-gray font-normal">Bitácora.</span>
+              </h2>
+              
+              <div class="w-12 h-px bg-brand-black mb-6"></div>
+              
+              <p class="text-brand-gray font-light text-sm md:text-base leading-relaxed max-w-sm mb-10">
+                El espacio personal y archivo doctrinario del Dr. Ricardo J. Cornaglia. Publicaciones, ensayos y análisis de jurisprudencia dedicados a la evolución del derecho social.
+              </p>
+              
+              <div class="hidden lg:block">
+                <a href="#" class="btn-outline">
+                  Explorar el Archivo Completo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 border-t border-brand-black">
+            
+            <a href="#" class="group block py-8 border-b border-gray-200 transition-all duration-300 reveal-element delay-100">
+              <div class="flex justify-between items-start gap-4">
+                <div class="group-hover:translate-x-3 transition-transform duration-500 ease-out">
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-brand-gray mb-3 block">Abril 2026 · Doctrina</span>
+                  <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black group-hover:text-brand-gray transition-colors">La reparación integral de los infortunios laborales</h3>
+                </div>
+                <div class="shrink-0 pt-2">
+                  <svg class="w-5 h-5 text-gray-300 group-hover:text-brand-black transition-colors transform -rotate-45 group-hover:rotate-0 duration-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="group block py-8 border-b border-gray-200 transition-all duration-300 reveal-element delay-200">
+              <div class="flex justify-between items-start gap-4">
+                <div class="group-hover:translate-x-3 transition-transform duration-500 ease-out">
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-brand-gray mb-3 block">Marzo 2026 · Jurisprudencia</span>
+                  <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black group-hover:text-brand-gray transition-colors">Análisis del fallo reciente sobre tutela sindical y discriminación</h3>
+                </div>
+                <div class="shrink-0 pt-2">
+                  <svg class="w-5 h-5 text-gray-300 group-hover:text-brand-black transition-colors transform -rotate-45 group-hover:rotate-0 duration-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="group block py-8 border-b border-gray-200 transition-all duration-300 reveal-element delay-300">
+              <div class="flex justify-between items-start gap-4">
+                <div class="group-hover:translate-x-3 transition-transform duration-500 ease-out">
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-brand-gray mb-3 block">Febrero 2026 · Ensayo</span>
+                  <h3 class="text-2xl lg:text-3xl font-heading font-semibold text-brand-black group-hover:text-brand-gray transition-colors">El principio protectorio ante las nuevas plataformas de trabajo</h3>
+                </div>
+                <div class="shrink-0 pt-2">
+                  <svg class="w-5 h-5 text-gray-300 group-hover:text-brand-black transition-colors transform -rotate-45 group-hover:rotate-0 duration-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+              </div>
+            </a>
+
+            <div class="pt-8 lg:hidden block reveal-element delay-300">
+              <a href="#" class="btn-outline w-full">
+                Explorar el Archivo
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="py-24 lg:py-32 bg-brand-white border-b border-brand-black">
+      <div class="container-custom">
+        
+        <div class="mb-12 lg:mb-16 reveal-element">
+          <span class="text-brand-gray text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Atención Confidencial</span>
+          <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-brand-black tracking-tight leading-[1.05]">
+            Inicie su <br/>
+            <span class="italic text-brand-gray font-normal">defensa hoy.</span>
+          </h2>
+        </div>
+
+        <div class="border border-brand-black flex flex-col lg:flex-row relative group reveal-element delay-100">
+          
+          <div class="lg:w-1/2 p-10 lg:p-16 border-b lg:border-b-0 lg:border-r border-brand-black bg-brand-white flex flex-col justify-between">
+            <div>
+              <h3 class="text-[10px] uppercase tracking-widest text-brand-gray font-bold mb-8">Canales Oficiales</h3>
+              
+              <div class="space-y-8">
+                <div class="group/link">
+                  <span class="block text-[10px] uppercase tracking-widest text-brand-gray mb-2">Correo Electrónico</span>
+                  <a href="mailto:contacto@estudiocornaglia.com.ar" class="text-xl md:text-2xl font-heading text-brand-black hover:text-brand-gray transition-colors border-b border-brand-black/20 hover:border-brand-gray pb-1 inline-block">
+                    contacto@estudiocornaglia.com.ar
+                  </a>
+                </div>
+                
+                <div class="group/link">
+                  <span class="block text-[10px] uppercase tracking-widest text-brand-gray mb-2">Línea Directa / WhatsApp</span>
+                  <a href="https://wa.me/5491160574390" target="_blank" class="text-2xl md:text-3xl font-heading text-brand-black hover:text-brand-gray transition-colors">
+                    +54 9 11 6057-4390
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-16 pt-8 border-t border-gray-200">
+              <p class="text-brand-gray font-light text-sm leading-relaxed max-w-sm">
+                Garantizamos absoluta reserva y secreto profesional en el tratamiento de su caso. Representación en Gran Buenos Aires y Ciudad Autónoma de Buenos Aires.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:w-1/2 p-10 lg:p-16 bg-brand-light flex flex-col justify-center items-start relative overflow-hidden transition-colors duration-500 hover:bg-gray-200">
+            <svg class="absolute -bottom-10 -right-10 w-64 h-64 text-brand-black opacity-[0.03] transform -rotate-12 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+
+            <h3 class="text-[10px] uppercase tracking-widest text-brand-gray font-bold mb-6 relative z-10">Atención Inmediata</h3>
+            <p class="text-2xl lg:text-3xl font-heading text-brand-black leading-snug mb-10 relative z-10">
+              Priorizamos la atención directa para brindarle una respuesta rápida a su conflicto laboral.
+            </p>
+            
+            <a href="https://wa.me/5491160574390" target="_blank" class="btn-primary w-full sm:w-auto relative z-10 flex items-center justify-between group/btn">
+              <span>Iniciar chat por WhatsApp</span>
+              <svg class="w-4 h-4 ml-4 transform group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+</Layout>
+
+<style is:global>
+  .reveal-element {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .reveal-element.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .delay-100 { transition-delay: 100ms; }
+  .delay-200 { transition-delay: 200ms; }
+  .delay-300 { transition-delay: 300ms; }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    
+    /* 1. LÓGICA DEL ACORDEÓN */
+    const items = document.querySelectorAll('.accordion-item');
+    items.forEach(item => {
+      const header = item.querySelector('.accordion-header') as HTMLElement;
+      const content = item.querySelector('.accordion-content') as HTMLElement;
+      const verticalIcon = item.querySelector('.accordion-icon-vertical') as HTMLElement;
+      
+      if (!header || !content || !verticalIcon) return;
+      
+      if (item.getAttribute('data-open') === 'true') {
+        verticalIcon.classList.remove('rotate-90');
+        verticalIcon.classList.add('rotate-0', 'opacity-0');
+      }
+      
+      header.addEventListener('click', () => {
+        const currentlyOpen = item.getAttribute('data-open') === 'true';
+        
+        items.forEach(otherItem => {
+          if (otherItem !== item) {
+            otherItem.setAttribute('data-open', 'false');
+            const otherContent = otherItem.querySelector('.accordion-content') as HTMLElement;
+            const otherVertical = otherItem.querySelector('.accordion-icon-vertical') as HTMLElement;
+            
+            if (otherContent && otherVertical) {
+              otherContent.style.gridTemplateRows = '0fr';
+              otherVertical.classList.remove('rotate-0', 'opacity-0');
+              otherVertical.classList.add('rotate-90');
+            }
+          }
+        });
+
+        if (!currentlyOpen) {
+          item.setAttribute('data-open', 'true');
+          content.style.gridTemplateRows = '1fr';
+          verticalIcon.classList.remove('rotate-90');
+          verticalIcon.classList.add('rotate-0', 'opacity-0');
+        } else {
+          item.setAttribute('data-open', 'false');
+          content.style.gridTemplateRows = '0fr';
+          verticalIcon.classList.remove('rotate-0', 'opacity-0');
+          verticalIcon.classList.add('rotate-90');
+        }
+      });
+    });
+
+    /* 2. LÓGICA DE ANIMACIÓN FADE-UP ON SCROLL */
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px 0px -10% 0px', // Se activa cuando el elemento asoma un 10%
+      threshold: 0
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target); 
+        }
+      });
+    }, observerOptions);
+
+    const revealElements = document.querySelectorAll('.reveal-element');
+    revealElements.forEach(el => observer.observe(el));
+
+  });
+</script>
